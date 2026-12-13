@@ -7,7 +7,7 @@ programa guarda a frase com o termo em destaque e busca a definição.
 ## Como instalar
 
 1. Abra a [última versão](../../releases/latest) e baixe o arquivo
-   `Leitor EPUB Anki Setup <versão>.exe`.
+   `Leitor.EPUB.Anki.Setup.<versão>.exe`.
 2. Execute o arquivo. Como o instalador não tem assinatura digital, o Windows
    pode mostrar o aviso "O Windows protegeu o computador". Clique em
    **Mais informações** e depois em **Executar assim mesmo**.
